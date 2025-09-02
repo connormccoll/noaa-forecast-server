@@ -1,0 +1,18 @@
+# Binaries
+noaa-mcp
+*.exe
+*.out
+
+# Build artifacts
+/dist/
+bin/
+coverage.*
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Go module sum backup (keep go.sum itself)
+# (keep go.sum for reproducible builds)
