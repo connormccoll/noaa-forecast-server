@@ -13,6 +13,3 @@ coverage.*
 .idea/
 .vscode/
 *.swp
-
-# Go module sum backup (keep go.sum itself)
-# (keep go.sum for reproducible builds)
